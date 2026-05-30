@@ -1,0 +1,42 @@
+{
+  "Stone": {
+    "id": "string",
+    "x": "number",
+    "y": "number",
+    "width": "number",
+    "height": "number",
+    "area": "number",
+    "dragCoefficient": "number",
+    "blockedArea": "number",
+    "contour": "array"
+  },
+  "FlowPoint": {
+    "x": "number",
+    "y": "number",
+    "velocity": "number",
+    "direction": "number",
+    "isDeadZone": "boolean"
+  },
+  "TankConfig": {
+    "width": "number",
+    "height": "number",
+    "pumpPosition": { "x": "number", "y": "number" },
+    "pumpPower": "number",
+    "deadZoneThreshold": "number"
+  },
+  "CVAnalysisResult": {
+    "stones": "Stone[]",
+    "tankDimensions": { "width": "number", "height": "number" },
+    "imageWidth": "number",
+    "imageHeight": "number"
+  },
+  "FlowAnalysisResult": {
+    "flowField": "FlowPoint[]",
+    "deadZones": "FlowPoint[]",
+    "averageVelocity": "number",
+    "maxVelocity": "number",
+    "minVelocity": "number",
+    "stones": "Stone[]",
+    "tankConfig": "TankConfig"
+  }
+}
